@@ -42,7 +42,8 @@ yarn.lock
 package-lock.json
 
 #Hayat's additions
-.nc
-.tif
-.tiff
-.csv
+**/images/*.nc
+*.tif
+*.tiff
+*.csv
+**/gpkg/*.gpkg
